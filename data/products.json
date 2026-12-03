@@ -1,0 +1,452 @@
+[
+  {
+    "id": 101, "name": "HP Pavilion 15", "brand": "HP", "category": "laptop", "type": "everyday",
+    "price": 45000, "stock": 10, "colors": ["Silver", "Blue"], "image": "",
+    "description": "A reliable everyday laptop for work and study.",
+    "specs": {"RAM": "8 GB", "Storage": "512 GB SSD", "Processor": "Intel Core i5", "Display": "15.6 inch Full HD", "Battery": "Up to 8 hours"}
+  },
+  {
+    "id": 102, "name": "Dell Inspiron 15", "brand": "Dell", "category": "laptop", "type": "everyday",
+    "price": 48000, "stock": 5, "colors": ["Silver", "Black"], "image": "",
+    "description": "Powerful multitasking with extra memory.",
+    "specs": {"RAM": "16 GB", "Storage": "512 GB SSD", "Processor": "AMD Ryzen 5", "Display": "15.6 inch Full HD", "Battery": "Up to 9 hours"}
+  },
+  {
+    "id": 103, "name": "Lenovo IdeaPad Slim 3", "brand": "Lenovo", "category": "laptop", "type": "budget",
+    "price": 42000, "stock": 8, "colors": ["Arctic Grey", "Abyss Blue"], "image": "",
+    "description": "Slim, light and budget friendly.",
+    "specs": {"RAM": "8 GB", "Storage": "256 GB SSD", "Processor": "Intel Core i3", "Display": "15.6 inch Full HD", "Battery": "Up to 7 hours"}
+  },
+  {
+    "id": 104, "name": "ASUS TUF Gaming F15", "brand": "ASUS", "category": "laptop", "type": "gaming",
+    "price": 62000, "stock": 4, "colors": ["Black", "Mecha Grey"], "image": "",
+    "description": "A gaming laptop with a dedicated graphics card.",
+    "specs": {"RAM": "16 GB", "Storage": "512 GB SSD", "Processor": "Intel Core i5", "Graphics": "NVIDIA RTX 3050", "Display": "15.6 inch 144Hz", "Battery": "Up to 6 hours"}
+  },
+  {
+    "id": 105, "name": "Samsung Galaxy M35", "brand": "Samsung", "category": "phone", "type": "mid-range",
+    "price": 18999, "stock": 12, "colors": ["Moonlight Blue", "Thunder Grey"], "image": "",
+    "description": "Big battery and bright AMOLED screen at a friendly price.",
+    "specs": {"RAM": "6 GB", "Storage": "128 GB", "Battery": "6000 mAh", "Display": "6.6 inch AMOLED", "Camera": "50 MP"}
+  },
+  {
+    "id": 106, "name": "Redmi Note 13 Pro", "brand": "Redmi", "category": "phone", "type": "mid-range",
+    "price": 24999, "stock": 9, "colors": ["Midnight Black", "Arctic White", "Coral Purple"], "image": "",
+    "description": "Great camera and fast performance for the price.",
+    "specs": {"RAM": "8 GB", "Storage": "256 GB", "Battery": "5100 mAh", "Display": "6.67 inch AMOLED", "Camera": "200 MP"}
+  },
+  {
+    "id": 107, "name": "Apple iPhone 15", "brand": "Apple", "category": "phone", "type": "flagship",
+    "price": 69900, "stock": 6, "colors": ["Black", "Blue", "Green", "Yellow", "Pink"], "image": "",
+    "description": "Premium build with an excellent camera.",
+    "specs": {"RAM": "6 GB", "Storage": "128 GB", "Battery": "All-day battery life", "Display": "6.1 inch OLED", "Camera": "48 MP"}
+  },
+  {
+    "id": 108, "name": "boAt Rockerz 450", "brand": "boAt", "category": "headphones", "type": "on-ear",
+    "price": 1499, "stock": 25, "colors": ["Luscious Black", "Hawk Blue"], "image": "",
+    "description": "Comfortable wireless on-ear headphones with strong bass.",
+    "specs": {"Battery": "Up to 15 hours", "Connectivity": "Bluetooth 5.0", "Noise Cancellation": "No"}
+  },
+  {
+    "id": 109, "name": "Sony WH-CH720N", "brand": "Sony", "category": "headphones", "type": "over-ear",
+    "price": 8990, "stock": 7, "colors": ["Black", "White", "Blue"], "image": "",
+    "description": "Lightweight over-ear headphones with noise cancelling.",
+    "specs": {"Battery": "Up to 35 hours", "Connectivity": "Bluetooth 5.3", "Noise Cancellation": "Yes (ANC)"}
+  },
+  {
+    "id": 110, "name": "Noise ColorFit Pro 4", "brand": "Noise", "category": "smartwatch", "type": "smartwatch",
+    "price": 2999, "stock": 15, "colors": ["Jet Black", "Rose Pink", "Silver Grey"], "image": "",
+    "description": "Bright display with Bluetooth calling and fitness tracking.",
+    "specs": {"Display": "1.72 inch", "Battery": "Up to 7 days", "Features": "Bluetooth calling, fitness tracking", "Water Resistance": "IP68"}
+  },
+  {
+    "id": 111, "name": "Acer Aspire Lite 14", "brand": "Acer", "category": "laptop", "type": "budget",
+    "price": 31990, "stock": 14, "colors": ["Silver"], "image": "",
+    "description": "An affordable, lightweight laptop for students and basic work.",
+    "specs": {"RAM": "8 GB", "Storage": "256 GB SSD", "Processor": "Intel Core i3", "Display": "14 inch Full HD", "Battery": "Up to 8 hours"}
+  },
+  {
+    "id": 112, "name": "ASUS Vivobook 16", "brand": "ASUS", "category": "laptop", "type": "everyday",
+    "price": 52990, "stock": 7, "colors": ["Indie Black", "Cool Silver"], "image": "",
+    "description": "A large 16 inch screen and 16 GB RAM for multitasking and creative work.",
+    "specs": {"RAM": "16 GB", "Storage": "512 GB SSD", "Processor": "AMD Ryzen 5", "Display": "16 inch WUXGA", "Battery": "Up to 10 hours"}
+  },
+  {
+    "id": 113, "name": "HP Victus 15", "brand": "HP", "category": "laptop", "type": "gaming",
+    "price": 72990, "stock": 6, "colors": ["Mica Silver", "Performance Blue"], "image": "",
+    "description": "A balanced gaming laptop with a fast display and a capable graphics card.",
+    "specs": {"RAM": "16 GB", "Storage": "512 GB SSD", "Processor": "Intel Core i5", "Graphics": "NVIDIA RTX 4050", "Display": "15.6 inch 144Hz", "Battery": "Up to 7 hours"}
+  },
+  {
+    "id": 114, "name": "Lenovo LOQ 15", "brand": "Lenovo", "category": "laptop", "type": "gaming",
+    "price": 84990, "stock": 3, "colors": ["Luna Grey"], "image": "",
+    "description": "A powerful gaming laptop with a Ryzen 7 processor and 1 TB storage.",
+    "specs": {"RAM": "16 GB", "Storage": "1 TB SSD", "Processor": "AMD Ryzen 7", "Graphics": "NVIDIA RTX 4060", "Display": "15.6 inch 144Hz", "Battery": "Up to 7 hours"}
+  },
+  {
+    "id": 115, "name": "Lenovo ThinkPad E14", "brand": "Lenovo", "category": "laptop", "type": "business",
+    "price": 69990, "stock": 9, "colors": ["Black"], "image": "",
+    "description": "A durable business laptop with a comfortable keyboard and long battery life.",
+    "specs": {"RAM": "16 GB", "Storage": "512 GB SSD", "Processor": "Intel Core i5", "Display": "14 inch WUXGA", "Battery": "Up to 11 hours"}
+  },
+  {
+    "id": 116, "name": "Apple MacBook Air 13 (M3)", "brand": "Apple", "category": "laptop", "type": "ultrabook",
+    "price": 114900, "stock": 8, "colors": ["Midnight", "Starlight", "Space Grey", "Silver"], "image": "",
+    "description": "Thin, silent and fast with an all-day battery.",
+    "specs": {"RAM": "8 GB", "Storage": "256 GB SSD", "Processor": "Apple M3", "Display": "13.6 inch Liquid Retina", "Battery": "Up to 18 hours"}
+  },
+  {
+    "id": 117, "name": "Dell XPS 13", "brand": "Dell", "category": "laptop", "type": "ultrabook",
+    "price": 134990, "stock": 3, "colors": ["Platinum", "Graphite"], "image": "",
+    "description": "A premium, compact ultrabook with a stunning OLED touch display.",
+    "specs": {"RAM": "16 GB", "Storage": "512 GB SSD", "Processor": "Intel Core Ultra 7", "Display": "13.4 inch OLED touch", "Battery": "Up to 15 hours"}
+  },
+  {
+    "id": 118, "name": "HP Spectre x360 14", "brand": "HP", "category": "laptop", "type": "2-in-1",
+    "price": 149990, "stock": 2, "colors": ["Nightfall Black", "Nocturne Blue"], "image": "",
+    "description": "A convertible 2-in-1 that works as a laptop and a tablet, with a 2.8K OLED screen.",
+    "specs": {"RAM": "16 GB", "Storage": "1 TB SSD", "Processor": "Intel Core Ultra 7", "Display": "14 inch 2.8K OLED touch", "Battery": "Up to 17 hours"}
+  },
+  {
+    "id": 119, "name": "ASUS ROG Strix G16", "brand": "ASUS", "category": "laptop", "type": "gaming",
+    "price": 164990, "stock": 0, "colors": ["Eclipse Gray"], "image": "",
+    "description": "A high-end gaming laptop with a 240Hz display and top-tier graphics.",
+    "specs": {"RAM": "16 GB", "Storage": "1 TB SSD", "Processor": "Intel Core i9", "Graphics": "NVIDIA RTX 4070", "Display": "16 inch 240Hz", "Battery": "Up to 5 hours"}
+  },
+  {
+    "id": 120, "name": "Realme Narzo N61", "brand": "Realme", "category": "phone", "type": "budget",
+    "price": 7999, "stock": 20, "colors": ["Marble Black", "Voyage Blue"], "image": "",
+    "description": "A very affordable phone with a big battery for everyday use.",
+    "specs": {"RAM": "4 GB", "Storage": "64 GB", "Battery": "5000 mAh", "Display": "6.74 inch LCD 90Hz", "Camera": "13 MP"}
+  },
+  {
+    "id": 121, "name": "Samsung Galaxy A55", "brand": "Samsung", "category": "phone", "type": "mid-range",
+    "price": 32999, "stock": 8, "colors": ["Awesome Navy", "Awesome Lilac"], "image": "",
+    "description": "A stylish metal-frame phone with a smooth 120Hz AMOLED display.",
+    "specs": {"RAM": "8 GB", "Storage": "128 GB", "Battery": "5000 mAh", "Display": "6.6 inch AMOLED 120Hz", "Camera": "50 MP"}
+  },
+  {
+    "id": 122, "name": "OnePlus Nord CE4", "brand": "OnePlus", "category": "phone", "type": "mid-range",
+    "price": 24999, "stock": 11, "colors": ["Celadon Marble", "Dark Chrome"], "image": "",
+    "description": "Fast performance with super quick 100W charging.",
+    "specs": {"RAM": "8 GB", "Storage": "128 GB", "Battery": "5500 mAh", "Display": "6.7 inch AMOLED", "Camera": "50 MP", "Charging": "100W"}
+  },
+  {
+    "id": 123, "name": "Google Pixel 8a", "brand": "Google", "category": "phone", "type": "mid-range",
+    "price": 52999, "stock": 5, "colors": ["Obsidian", "Porcelain", "Bay"], "image": "",
+    "description": "A compact phone known for its clean software and excellent photos.",
+    "specs": {"RAM": "8 GB", "Storage": "128 GB", "Battery": "4492 mAh", "Display": "6.1 inch OLED 120Hz", "Camera": "64 MP"}
+  },
+  {
+    "id": 124, "name": "iQOO Neo 9 Pro", "brand": "iQOO", "category": "phone", "type": "gaming",
+    "price": 36999, "stock": 7, "colors": ["Fiery Red", "Conqueror Black"], "image": "",
+    "description": "A performance phone built for gaming with a 144Hz display.",
+    "specs": {"RAM": "8 GB", "Storage": "256 GB", "Battery": "5160 mAh", "Display": "6.78 inch AMOLED 144Hz", "Camera": "50 MP"}
+  },
+  {
+    "id": 125, "name": "Poco X6 Pro", "brand": "Poco", "category": "phone", "type": "mid-range",
+    "price": 26999, "stock": 10, "colors": ["Racing Grey", "Spectre Black", "Yellow"], "image": "",
+    "description": "Flagship-level speed at a mid-range price.",
+    "specs": {"RAM": "8 GB", "Storage": "256 GB", "Battery": "5000 mAh", "Display": "6.67 inch AMOLED 120Hz", "Camera": "64 MP"}
+  },
+  {
+    "id": 126, "name": "Samsung Galaxy S24 Ultra", "brand": "Samsung", "category": "phone", "type": "flagship",
+    "price": 129999, "stock": 4, "colors": ["Titanium Black", "Titanium Gray", "Titanium Violet"], "image": "",
+    "description": "Top-of-the-line phone with a 200 MP camera and built-in stylus.",
+    "specs": {"RAM": "12 GB", "Storage": "256 GB", "Battery": "5000 mAh", "Display": "6.8 inch AMOLED", "Camera": "200 MP"}
+  },
+  {
+    "id": 127, "name": "Apple iPhone 15 Pro", "brand": "Apple", "category": "phone", "type": "flagship",
+    "price": 119900, "stock": 5, "colors": ["Black Titanium", "White Titanium", "Blue Titanium", "Natural Titanium"], "image": "",
+    "description": "Lightweight titanium design with a pro-grade camera system.",
+    "specs": {"RAM": "8 GB", "Storage": "256 GB", "Battery": "All-day battery life", "Display": "6.1 inch OLED", "Camera": "48 MP"}
+  },
+  {
+    "id": 128, "name": "Motorola Razr 40", "brand": "Motorola", "category": "phone", "type": "foldable",
+    "price": 59999, "stock": 3, "colors": ["Sage Green", "Summer Lilac", "Vanilla Cream"], "image": "",
+    "description": "A pocket-sized flip phone that folds in half.",
+    "specs": {"RAM": "8 GB", "Storage": "256 GB", "Battery": "4200 mAh", "Display": "6.9 inch foldable pOLED", "Camera": "64 MP"}
+  },
+  {
+    "id": 129, "name": "boAt Airdopes 141", "brand": "boAt", "category": "headphones", "type": "earbuds",
+    "price": 1299, "stock": 30, "colors": ["Bold Black", "Cherry Blossom"], "image": "",
+    "description": "Budget true wireless earbuds with long playback and low latency mode.",
+    "specs": {"Battery": "Up to 42 hours (with case)", "Connectivity": "Bluetooth 5.1", "Noise Cancellation": "No"}
+  },
+  {
+    "id": 130, "name": "Noise Buds VS104", "brand": "Noise", "category": "headphones", "type": "earbuds",
+    "price": 999, "stock": 28, "colors": ["Carbon Black", "Snow White"], "image": "",
+    "description": "Lightweight true wireless earbuds at a very low price.",
+    "specs": {"Battery": "Up to 45 hours (with case)", "Connectivity": "Bluetooth 5.3", "Noise Cancellation": "No"}
+  },
+  {
+    "id": 131, "name": "Realme Buds Air 6", "brand": "Realme", "category": "headphones", "type": "earbuds",
+    "price": 3299, "stock": 12, "colors": ["Forest Green", "Fluid Silver"], "image": "",
+    "description": "Earbuds with active noise cancellation and punchy bass.",
+    "specs": {"Battery": "Up to 40 hours (with case)", "Connectivity": "Bluetooth 5.3", "Noise Cancellation": "Yes (ANC)"}
+  },
+  {
+    "id": 132, "name": "Apple AirPods Pro (2nd generation)", "brand": "Apple", "category": "headphones", "type": "earbuds",
+    "price": 24900, "stock": 6, "colors": ["White"], "image": "",
+    "description": "Premium earbuds with excellent noise cancellation and seamless Apple device pairing.",
+    "specs": {"Battery": "Up to 30 hours (with case)", "Connectivity": "Bluetooth 5.3", "Noise Cancellation": "Yes (ANC)"}
+  },
+  {
+    "id": 133, "name": "Sony WH-1000XM5", "brand": "Sony", "category": "headphones", "type": "over-ear",
+    "price": 29990, "stock": 0, "colors": ["Black", "Silver"], "image": "",
+    "description": "Industry-leading noise cancelling headphones with superb sound.",
+    "specs": {"Battery": "Up to 30 hours", "Connectivity": "Bluetooth 5.2", "Noise Cancellation": "Yes (ANC)"}
+  },
+  {
+    "id": 134, "name": "JBL Tune 770NC", "brand": "JBL", "category": "headphones", "type": "over-ear",
+    "price": 7999, "stock": 9, "colors": ["Black", "Blue", "White"], "image": "",
+    "description": "Foldable over-ear headphones with noise cancelling and very long battery life.",
+    "specs": {"Battery": "Up to 70 hours (ANC off)", "Connectivity": "Bluetooth 5.3", "Noise Cancellation": "Yes (ANC)"}
+  },
+  {
+    "id": 135, "name": "boAt Rockerz 255 Pro+", "brand": "boAt", "category": "headphones", "type": "neckband",
+    "price": 1299, "stock": 22, "colors": ["Active Black", "Navy Blue"], "image": "",
+    "description": "Sweat-resistant neckband earphones with fast charging and long playtime.",
+    "specs": {"Battery": "Up to 60 hours", "Connectivity": "Bluetooth 5.0", "Noise Cancellation": "No"}
+  },
+  {
+    "id": 136, "name": "Bose QuietComfort Headphones", "brand": "Bose", "category": "headphones", "type": "over-ear",
+    "price": 34900, "stock": 4, "colors": ["Black", "White Smoke", "Moonstone Blue"], "image": "",
+    "description": "Very comfortable premium headphones with class-leading noise cancellation.",
+    "specs": {"Battery": "Up to 24 hours", "Connectivity": "Bluetooth 5.1", "Noise Cancellation": "Yes (ANC)"}
+  },
+  {
+    "id": 137, "name": "boAt BassHeads 100", "brand": "boAt", "category": "headphones", "type": "wired earphones",
+    "price": 399, "stock": 40, "colors": ["Black", "Red", "Blue"], "image": "",
+    "description": "Simple wired earphones with deep bass and an in-line microphone.",
+    "specs": {"Battery": "Not applicable (wired)", "Connectivity": "3.5 mm wired", "Noise Cancellation": "No"}
+  },
+  {
+    "id": 138, "name": "boAt Wave Call 2", "brand": "boAt", "category": "smartwatch", "type": "smartwatch",
+    "price": 1799, "stock": 24, "colors": ["Active Black", "Deep Blue"], "image": "",
+    "description": "A budget smartwatch with a large HD display and Bluetooth calling.",
+    "specs": {"Display": "1.83 inch HD", "Battery": "Up to 7 days", "Features": "Bluetooth calling, heart rate", "Water Resistance": "IP68"}
+  },
+  {
+    "id": 139, "name": "Fire-Boltt Ninja Call Pro Plus", "brand": "Fire-Boltt", "category": "smartwatch", "type": "smartwatch",
+    "price": 1499, "stock": 30, "colors": ["Black", "Gold"], "image": "",
+    "description": "An affordable calling smartwatch with a voice assistant.",
+    "specs": {"Display": "1.83 inch", "Battery": "Up to 5 days", "Features": "Bluetooth calling, voice assistant", "Water Resistance": "IP67"}
+  },
+  {
+    "id": 140, "name": "Amazfit Bip 5", "brand": "Amazfit", "category": "smartwatch", "type": "smartwatch",
+    "price": 6999, "stock": 8, "colors": ["Black", "Cream", "Soft Pink"], "image": "",
+    "description": "A large-screen smartwatch with built-in GPS and long battery life.",
+    "specs": {"Display": "1.91 inch", "Battery": "Up to 10 days", "Features": "Built-in GPS, Bluetooth calling", "Water Resistance": "5 ATM"}
+  },
+  {
+    "id": 141, "name": "Xiaomi Smart Band 8", "brand": "Xiaomi", "category": "smartwatch", "type": "fitness band",
+    "price": 2499, "stock": 18, "colors": ["Graphite Black", "Champagne Gold"], "image": "",
+    "description": "A slim fitness band with a bright AMOLED screen and two-week battery life.",
+    "specs": {"Display": "1.62 inch AMOLED", "Battery": "Up to 16 days", "Features": "Fitness and sleep tracking", "Water Resistance": "5 ATM"}
+  },
+  {
+    "id": 142, "name": "Garmin Forerunner 55", "brand": "Garmin", "category": "smartwatch", "type": "sports watch",
+    "price": 17990, "stock": 5, "colors": ["Black", "Aqua", "White"], "image": "",
+    "description": "A running watch with accurate GPS and personalised training suggestions.",
+    "specs": {"Display": "1.04 inch", "Battery": "Up to 2 weeks", "Features": "Built-in GPS, running coach", "Water Resistance": "5 ATM"}
+  },
+  {
+    "id": 143, "name": "Samsung Galaxy Watch7", "brand": "Samsung", "category": "smartwatch", "type": "smartwatch",
+    "price": 29999, "stock": 6, "colors": ["Green", "Cream", "Silver"], "image": "",
+    "description": "A premium Android smartwatch with advanced health sensors.",
+    "specs": {"Display": "1.5 inch AMOLED", "Battery": "Up to 40 hours", "Features": "Health sensors, GPS", "Water Resistance": "5 ATM + IP68"}
+  },
+  {
+    "id": 144, "name": "Apple Watch Series 9", "brand": "Apple", "category": "smartwatch", "type": "smartwatch",
+    "price": 41900, "stock": 4, "colors": ["Midnight", "Starlight", "Silver", "Pink"], "image": "",
+    "description": "A fast, bright smartwatch that works best with iPhone.",
+    "specs": {"Display": "1.9 inch Always-On Retina", "Battery": "Up to 18 hours", "Features": "GPS, ECG, blood oxygen", "Water Resistance": "50 metres"}
+  },
+  {
+    "id": 145, "name": "Apple iPad (10th generation)", "brand": "Apple", "category": "tablet", "type": "mid-range",
+    "price": 34900, "stock": 7, "colors": ["Blue", "Pink", "Yellow", "Silver"], "image": "",
+    "description": "A colourful all-rounder tablet for study, drawing and entertainment.",
+    "specs": {"RAM": "4 GB", "Storage": "64 GB", "Display": "10.9 inch Liquid Retina", "Battery": "Up to 10 hours", "Connectivity": "Wi-Fi"}
+  },
+  {
+    "id": 146, "name": "Samsung Galaxy Tab A9+", "brand": "Samsung", "category": "tablet", "type": "budget",
+    "price": 19999, "stock": 10, "colors": ["Graphite", "Silver", "Navy"], "image": "",
+    "description": "An affordable tablet with a big 11 inch screen and quad speakers.",
+    "specs": {"RAM": "4 GB", "Storage": "64 GB", "Display": "11 inch 90Hz", "Battery": "7040 mAh", "Connectivity": "Wi-Fi"}
+  },
+  {
+    "id": 147, "name": "Lenovo Tab M10 Plus (3rd Gen)", "brand": "Lenovo", "category": "tablet", "type": "budget",
+    "price": 15999, "stock": 12, "colors": ["Storm Grey"], "image": "",
+    "description": "A family-friendly tablet with 128 GB storage and a sharp 2K display.",
+    "specs": {"RAM": "4 GB", "Storage": "128 GB", "Display": "10.61 inch 2K", "Battery": "7700 mAh", "Connectivity": "Wi-Fi"}
+  },
+  {
+    "id": 148, "name": "Xiaomi Pad 6", "brand": "Xiaomi", "category": "tablet", "type": "mid-range",
+    "price": 26999, "stock": 8, "colors": ["Gravity Gray", "Mist Blue"], "image": "",
+    "description": "A smooth 144Hz tablet with a large battery and strong performance.",
+    "specs": {"RAM": "6 GB", "Storage": "128 GB", "Display": "11 inch 144Hz", "Battery": "8840 mAh", "Connectivity": "Wi-Fi"}
+  },
+  {
+    "id": 149, "name": "Apple iPad Pro 11-inch (M4)", "brand": "Apple", "category": "tablet", "type": "premium",
+    "price": 99900, "stock": 3, "colors": ["Space Black", "Silver"], "image": "",
+    "description": "An ultra-thin, laptop-class tablet with an OLED display.",
+    "specs": {"RAM": "8 GB", "Storage": "256 GB", "Display": "11 inch Ultra Retina XDR OLED", "Battery": "Up to 10 hours", "Connectivity": "Wi-Fi"}
+  },
+  {
+    "id": 150, "name": "JBL Flip 6", "brand": "JBL", "category": "speaker", "type": "portable bluetooth speaker",
+    "price": 9999, "stock": 10, "colors": ["Black", "Blue", "Red", "Teal"], "image": "",
+    "description": "A rugged, waterproof portable speaker with powerful sound.",
+    "specs": {"Battery": "Up to 12 hours", "Output Power": "30 W", "Water Resistance": "IP67", "Connectivity": "Bluetooth 5.1"}
+  },
+  {
+    "id": 151, "name": "boAt Stone 352", "brand": "boAt", "category": "speaker", "type": "portable bluetooth speaker",
+    "price": 1799, "stock": 25, "colors": ["Black", "Blue", "Red"], "image": "",
+    "description": "A small, budget-friendly Bluetooth speaker with a splash-proof body.",
+    "specs": {"Battery": "Up to 12 hours", "Output Power": "10 W", "Water Resistance": "IPX7", "Connectivity": "Bluetooth 5.0"}
+  },
+  {
+    "id": 152, "name": "Sony SRS-XB100", "brand": "Sony", "category": "speaker", "type": "portable bluetooth speaker",
+    "price": 4990, "stock": 9, "colors": ["Black", "Blue", "Orange"], "image": "",
+    "description": "A compact speaker with extra bass and a handy carry strap.",
+    "specs": {"Battery": "Up to 16 hours", "Water Resistance": "IP67", "Connectivity": "Bluetooth 5.3", "Features": "Extra Bass, strap included"}
+  },
+  {
+    "id": 153, "name": "Amazon Echo Dot (5th generation)", "brand": "Amazon", "category": "speaker", "type": "smart speaker",
+    "price": 4499, "stock": 15, "colors": ["Charcoal", "Glacier White", "Deep Sea Blue"], "image": "",
+    "description": "A smart speaker with Alexa for music, alarms, smart home control and more.",
+    "specs": {"Voice Assistant": "Alexa", "Connectivity": "Wi-Fi and Bluetooth", "Power": "Mains powered", "Features": "Built-in temperature sensor"}
+  },
+  {
+    "id": 154, "name": "boAt Aavante Bar 1160", "brand": "boAt", "category": "speaker", "type": "soundbar",
+    "price": 4999, "stock": 11, "colors": ["Black"], "image": "",
+    "description": "A budget soundbar that upgrades your TV sound.",
+    "specs": {"Output Power": "60 W", "Channels": "2.0", "Connectivity": "Bluetooth 5.0, AUX, USB", "Power": "Mains powered"}
+  },
+  {
+    "id": 155, "name": "JBL Cinema SB170", "brand": "JBL", "category": "speaker", "type": "soundbar",
+    "price": 11999, "stock": 6, "colors": ["Black"], "image": "",
+    "description": "A slim soundbar with Dolby Digital and an easy HDMI ARC connection.",
+    "specs": {"Output Power": "110 W", "Channels": "2.0", "Connectivity": "HDMI ARC, Bluetooth, Optical", "Features": "Dolby Digital"}
+  },
+  {
+    "id": 156, "name": "Xiaomi Smart TV A 43", "brand": "Xiaomi", "category": "tv", "type": "full hd tv",
+    "price": 24999, "stock": 9, "colors": ["Black"], "image": "",
+    "description": "An affordable 43 inch Full HD smart TV for everyday viewing.",
+    "specs": {"Screen Size": "43 inch", "Resolution": "Full HD", "Panel": "LED", "Smart OS": "Google TV", "Refresh Rate": "60 Hz"}
+  },
+  {
+    "id": 157, "name": "Samsung Crystal 4K Vision Pro 50", "brand": "Samsung", "category": "tv", "type": "4k tv",
+    "price": 42999, "stock": 6, "colors": ["Black"], "image": "",
+    "description": "A 50 inch 4K smart TV with vivid colours.",
+    "specs": {"Screen Size": "50 inch", "Resolution": "4K Ultra HD", "Panel": "LED", "Smart OS": "Tizen", "Refresh Rate": "60 Hz"}
+  },
+  {
+    "id": 158, "name": "Sony Bravia 55-inch 4K Google TV", "brand": "Sony", "category": "tv", "type": "4k tv",
+    "price": 64990, "stock": 4, "colors": ["Black"], "image": "",
+    "description": "A 55 inch 4K TV with Sony picture processing and Dolby Vision.",
+    "specs": {"Screen Size": "55 inch", "Resolution": "4K Ultra HD", "Panel": "LED", "Smart OS": "Google TV", "Refresh Rate": "60 Hz"}
+  },
+  {
+    "id": 159, "name": "LG OLED evo C4 55", "brand": "LG", "category": "tv", "type": "oled tv",
+    "price": 139990, "stock": 2, "colors": ["Black"], "image": "",
+    "description": "A premium 55 inch OLED TV with perfect blacks and a 120Hz refresh rate for gaming.",
+    "specs": {"Screen Size": "55 inch", "Resolution": "4K Ultra HD", "Panel": "OLED", "Smart OS": "webOS", "Refresh Rate": "120 Hz"}
+  },
+  {
+    "id": 160, "name": "Canon EOS R50", "brand": "Canon", "category": "camera", "type": "mirrorless camera",
+    "price": 69995, "stock": 5, "colors": ["Black", "White"], "image": "",
+    "description": "A small, easy-to-use mirrorless camera for photos and vlogs.",
+    "specs": {"Sensor": "24.2 MP APS-C", "Video": "4K", "Lens": "18-45 mm kit lens", "Screen": "Flip-out touchscreen"}
+  },
+  {
+    "id": 161, "name": "Sony ZV-E10", "brand": "Sony", "category": "camera", "type": "mirrorless camera",
+    "price": 62990, "stock": 4, "colors": ["Black", "White"], "image": "",
+    "description": "A vlogging camera with interchangeable lenses and a flip-out screen.",
+    "specs": {"Sensor": "24.2 MP APS-C", "Video": "4K", "Lens": "16-50 mm kit lens", "Screen": "Flip-out touchscreen"}
+  },
+  {
+    "id": 162, "name": "Nikon D3500", "brand": "Nikon", "category": "camera", "type": "dslr camera",
+    "price": 42995, "stock": 6, "colors": ["Black"], "image": "",
+    "description": "A beginner-friendly DSLR with long battery life and sharp photos.",
+    "specs": {"Sensor": "24.2 MP APS-C", "Video": "Full HD", "Lens": "18-55 mm kit lens", "Battery": "About 1550 shots"}
+  },
+  {
+    "id": 163, "name": "GoPro HERO12 Black", "brand": "GoPro", "category": "camera", "type": "action camera",
+    "price": 38990, "stock": 8, "colors": ["Black"], "image": "",
+    "description": "A waterproof action camera with super-smooth stabilised video.",
+    "specs": {"Photo": "27 MP", "Video": "5.3K", "Waterproof": "Up to 10 metres", "Stabilisation": "HyperSmooth 6.0"}
+  },
+  {
+    "id": 164, "name": "Fujifilm Instax Mini 12", "brand": "Fujifilm", "category": "camera", "type": "instant camera",
+    "price": 7999, "stock": 14, "colors": ["Mint Green", "Pastel Blue", "Blossom Pink", "Lilac Purple", "Clay White"], "image": "",
+    "description": "A fun instant camera that prints credit-card sized photos.",
+    "specs": {"Film": "Instax Mini", "Features": "Automatic exposure, selfie mirror", "Power": "2 AA batteries"}
+  },
+  {
+    "id": 165, "name": "Xiaomi Power Bank 3i 20000mAh", "brand": "Xiaomi", "category": "accessory", "type": "power bank",
+    "price": 2199, "stock": 35, "colors": ["Black", "Silver"], "image": "",
+    "description": "A high-capacity power bank that charges most phones several times.",
+    "specs": {"Capacity": "20000 mAh", "Output": "18 W fast charging", "Ports": "USB-C and 2 USB-A"}
+  },
+  {
+    "id": 166, "name": "Anker PowerCore 10000", "brand": "Anker", "category": "accessory", "type": "power bank",
+    "price": 1999, "stock": 28, "colors": ["Black", "Blue"], "image": "",
+    "description": "A pocket-sized power bank that is easy to carry every day.",
+    "specs": {"Capacity": "10000 mAh", "Output": "12 W", "Ports": "USB-A", "Weight": "180 g"}
+  },
+  {
+    "id": 167, "name": "Logitech M331 Silent Plus", "brand": "Logitech", "category": "accessory", "type": "wireless mouse",
+    "price": 1295, "stock": 40, "colors": ["Black", "Red", "Blue"], "image": "",
+    "description": "A quiet wireless mouse that is comfortable for long work sessions.",
+    "specs": {"Connectivity": "Wireless (USB receiver)", "Battery": "Up to 24 months", "Features": "Silent clicks"}
+  },
+  {
+    "id": 168, "name": "Logitech MX Master 3S", "brand": "Logitech", "category": "accessory", "type": "wireless mouse",
+    "price": 9995, "stock": 7, "colors": ["Graphite", "Pale Grey"], "image": "",
+    "description": "A premium productivity mouse with an ultra-precise scroll wheel.",
+    "specs": {"Connectivity": "Bluetooth and USB receiver", "Sensor": "8000 DPI", "Battery": "Up to 70 days", "Features": "Silent clicks, multi-device"}
+  },
+  {
+    "id": 169, "name": "Logitech K380", "brand": "Logitech", "category": "accessory", "type": "bluetooth keyboard",
+    "price": 2995, "stock": 16, "colors": ["Dark Grey", "Rose", "Off-white"], "image": "",
+    "description": "A slim, compact keyboard that pairs with up to three devices.",
+    "specs": {"Connectivity": "Bluetooth, up to 3 devices", "Battery": "Up to 24 months", "Layout": "Compact"}
+  },
+  {
+    "id": 170, "name": "Keychron K2", "brand": "Keychron", "category": "accessory", "type": "mechanical keyboard",
+    "price": 8999, "stock": 5, "colors": ["Grey", "Black"], "image": "",
+    "description": "A compact wireless mechanical keyboard that works with Mac and Windows.",
+    "specs": {"Switches": "Gateron Brown", "Connectivity": "Bluetooth and USB-C wired", "Layout": "75%", "Battery": "Up to 72 hours"}
+  },
+  {
+    "id": 171, "name": "Samsung T7 Portable SSD 1TB", "brand": "Samsung", "category": "accessory", "type": "external ssd",
+    "price": 8499, "stock": 13, "colors": ["Titan Gray", "Indigo Blue", "Metallic Red"], "image": "",
+    "description": "A fast, pocket-sized external SSD for backups and large files.",
+    "specs": {"Capacity": "1 TB", "Speed": "Up to 1050 MB/s", "Interface": "USB 3.2 Gen 2"}
+  },
+  {
+    "id": 172, "name": "Logitech C920 HD Pro Webcam", "brand": "Logitech", "category": "accessory", "type": "webcam",
+    "price": 5995, "stock": 9, "colors": ["Black"], "image": "",
+    "description": "A reliable 1080p webcam for video calls and streaming.",
+    "specs": {"Resolution": "1080p Full HD", "Microphone": "Dual stereo", "Connectivity": "USB"}
+  },
+  {
+    "id": 173, "name": "Apple 20W USB-C Power Adapter", "brand": "Apple", "category": "accessory", "type": "charger",
+    "price": 1900, "stock": 20, "colors": ["White"], "image": "",
+    "description": "A compact fast charger for iPhone and iPad.",
+    "specs": {"Output": "20 W", "Port": "USB-C", "Compatible With": "iPhone, iPad"}
+  },
+  {
+    "id": 174, "name": "American Tourister Laptop Backpack", "brand": "American Tourister", "category": "accessory", "type": "laptop bag",
+    "price": 2299, "stock": 17, "colors": ["Black", "Navy Blue", "Grey"], "image": "",
+    "description": "A roomy backpack with a padded laptop sleeve for daily commuting.",
+    "specs": {"Fits": "Laptops up to 15.6 inch", "Capacity": "28 litres", "Features": "Water-resistant fabric, padded laptop sleeve"}
+  },
+  {
+    "id": 175, "name": "Spigen Ultra Hybrid Case for iPhone 15", "brand": "Spigen", "category": "accessory", "type": "phone case",
+    "price": 1499, "stock": 25, "colors": ["Crystal Clear", "Matte Black"], "image": "",
+    "description": "A slim, clear case that protects your phone without hiding its colour.",
+    "specs": {"Compatible With": "Apple iPhone 15", "Material": "Polycarbonate and TPU", "Features": "Raised edges for camera and screen"}
+  }
+]

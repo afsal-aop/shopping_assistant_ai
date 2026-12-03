@@ -1,0 +1,44 @@
+[
+  {
+    "id": 1,
+    "question": "What is your return policy?",
+    "answer": "You can return most products within 7 days of delivery if they are unused and in their original packaging. Refunds are processed within 5-7 working days after we receive the item.",
+    "keywords": ["return", "refund", "money back", "replace"]
+  },
+  {
+    "id": 2,
+    "question": "How long does delivery take?",
+    "answer": "Delivery usually takes 3-5 working days. Orders above ₹999 have free shipping.",
+    "keywords": ["delivery", "shipping", "ship", "deliver", "how long"]
+  },
+  {
+    "id": 3,
+    "question": "Which payment methods do you accept?",
+    "answer": "We accept UPI, credit and debit cards, net banking and cash on delivery. EMI is available on selected products.",
+    "keywords": ["payment", "pay ", "upi", "emi", "cash on delivery", "cod", "card"]
+  },
+  {
+    "id": 4,
+    "question": "Do products come with a warranty?",
+    "answer": "Yes. Laptops and phones carry a 1-year manufacturer warranty, and accessories carry a 6-month warranty.",
+    "keywords": ["warranty", "guarantee"]
+  },
+  {
+    "id": 5,
+    "question": "How can I track my order?",
+    "answer": "Order tracking is coming soon. For now, please use the tracking link in your confirmation email.",
+    "keywords": ["track", "where is my order", "order status"]
+  },
+  {
+    "id": 6,
+    "question": "How do I contact customer support?",
+    "answer": "You can reach us at support@techstore.example or call 1800-000-000 (Mon-Sat, 9 AM to 6 PM).",
+    "keywords": ["contact", "support", "customer care", "helpline", "phone number", "email"]
+  },
+  {
+    "id": 7,
+    "question": "Can I cancel my order?",
+    "answer": "Yes, you can cancel an order before it is shipped. Once it has been shipped, you can refuse delivery or return it under our return policy.",
+    "keywords": ["cancel"]
+  }
+]
